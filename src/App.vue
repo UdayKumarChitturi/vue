@@ -2,6 +2,7 @@
 <template>
     <div class="wrapper">
       <HelloWorld msg="You did it!" />
+      <HelloWorld msg="Nice Job!" />
     </div>
 </template>
 
